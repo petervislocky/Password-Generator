@@ -1,6 +1,7 @@
+import argparse
 import random
 import string
-import argparse
+
 
 def generate_password(length, use_upper, use_lower, use_digits, use_symbols):
     characters = ''
